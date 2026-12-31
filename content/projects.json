@@ -1,0 +1,175 @@
+[
+  {
+    "id": "transport",
+    "title": "Adaptive multifidelity for nuclear microreactor dynamics",
+    "description": "We investigate adaptive multifidelity methods for microreactor transient analysis. By assessing where inexpensive point-kinetics models are adequate and where spatially resolved neutron transport is needed, we aim to improve the reliability and efficiency of coupled simulations of reactor dynamics. Our initial work compares point kinetics with spatial kinetics for a loss-of-heat-sink transient.",
+    "thrust": "Reactor Physics",
+    "students": [
+      "Alex Nellis"
+    ],
+    "image": "assets/thrusts/reactor-physics-griffin.webp",
+    "image_alt": "Griffin simulation showing spatial variation on a three-dimensional model",
+    "support": "U.S. Department of Energy, Nuclear Energy University Program",
+    "image_style": "physics",
+    "related_links": [
+      {
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7299341",
+        "label": "Nellis et al. (2026) · Point kinetics assessment — preprint"
+      }
+    ],
+    "image_caption": "Griffin simulation of a spatially varying reactor physics field."
+  },
+  {
+    "id": "multiphysics",
+    "title": "Hydrogen migration in hydrides for microreactor applications",
+    "description": "Hydride fuels and moderators can undergo hydrogen redistribution and dissociation during operation. We study the characteristic time scales of hydrogen migration in zirconium and yttrium hydrides and its interaction with heat transfer and reactor physics, to better understand the influence of these processes on reactor behavior.",
+    "thrust": "Multiphysics Modeling",
+    "students": [
+      "Felicity Griffin"
+    ],
+    "image": "assets/projects/hydrogen-migration.webp",
+    "image_alt": "Two hydride rod simulations with solid temperature and stoichiometric ratio color scales",
+    "support": "DOE Nuclear Energy Advanced Modeling and Simulation program; Sawtooth Simulations, LLC",
+    "heading_id": "microreactors",
+    "related_links": [
+      {
+        "url": "https://www.ans.org/pubs/transactions/article-61405/",
+        "label": "Griffin & Terlizzi (2026) · Hydrogen migration time scales"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.anucene.2023.109735",
+        "label": "Terlizzi & Labouré (2023) · Asymptotic hydrogen redistribution"
+      }
+    ],
+    "image_caption": "Predicted solid temperature (a) and hydrogen-to-metal stoichiometric ratio (b) in hydride rods.",
+    "image_style": "white"
+  },
+  {
+    "id": "marvel",
+    "title": "Multiphysics modeling of the MARVEL core",
+    "description": "MARVEL (Microreactor Applications Research, Validation and Evaluation), Idaho National Laboratory’s experimental microreactor, reached first criticality on December 17, 2026. We develop and refine high-fidelity coupled models of the core using NEAMS tools to study its neutronic, thermal and thermal-hydraulic behavior and support model verification and validation against experimental data.",
+    "thrust": "Multiphysics Modeling",
+    "students": [
+      "Felicity Griffin"
+    ],
+    "image": "assets/thrusts/multiphysics-marvel.webp",
+    "image_alt": "MARVEL multiphysics model with temperature and power-density color scales",
+    "image_style": "marvel",
+    "support": "DOE Nuclear Energy Advanced Modeling and Simulation program",
+    "related_links": [
+      {
+        "url": "https://inldigitallibrary.inl.gov/content/uploads/50/2026/04/Sort_139724.pdf",
+        "label": "2024 NEAMS report · Towards a high-fidelity MARVEL model"
+      },
+      {
+        "url": "https://doi.org/10.2172/3019557",
+        "label": "2025 NEAMS report · Refining MARVEL model accuracy"
+      },
+      {
+        "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+        "label": "INL announcement · MARVEL reaches criticality"
+      }
+    ],
+    "image_caption": "Coupled MARVEL model showing temperature and volumetric power density."
+  },
+  {
+    "id": "nuclear-data",
+    "title": "Uncertainty propagation in safety transients",
+    "description": "Uncertain nuclear data affect predictions of criticality and reactor dynamics. We study how these uncertainties propagate to kinetics parameters and safety-transient predictions, and identify which data contribute most to the uncertainty in quantities of engineering interest. Recent work examines beryllium-9 scattering uncertainties for fast and epithermal space reactors.",
+    "thrust": "Reactor Physics",
+    "students": [
+      "Jacob Wisienski"
+    ],
+    "image": "assets/projects/beryllium-uncertainty.png",
+    "image_alt": "Convergence of normalized effective multiplication factor uncertainty with stochastic sample count",
+    "support": "U.S. Nuclear Regulatory Commission and DTRA-IIRM",
+    "image_style": "white",
+    "image_credit": "Wisienski & Terlizzi (2026), Figure 3(a) · Be-9 elastic scattering",
+    "related_links": [
+      {
+        "url": "https://arxiv.org/abs/2612.38257",
+        "label": "Wisienski & Terlizzi (2026) · Beryllium-9 scattering data uncertainties — preprint"
+      }
+    ],
+    "image_caption": "Convergence of uncertainty in the effective multiplication factor from Be-9 elastic scattering as sample size increases."
+  },
+  {
+    "id": "design",
+    "title": "TPMS-enhanced reactor core geometry",
+    "description": "Triply periodic minimal surfaces (TPMS) offer a versatile family of geometries for advanced reactor cores. We explore their potential to improve compact reactor designs through coupled considerations of neutronics, thermal performance, and manufacturing feasibility.",
+    "thrust": "Advanced Reactor Designs",
+    "students": [
+      "Julia Pontes",
+      "Daniel Flynn"
+    ],
+    "former_students": ["Alessio Crosa"],
+    "image": "assets/thrusts/advanced-design-tpms.webp",
+    "image_alt": "Red and blue triply periodic minimal surface core geometry",
+    "support": "J. Brennan Endowment",
+    "image_style": "tpms",
+    "image_caption": "Three-dimensional triply periodic minimal surface (TPMS) geometry for an advanced reactor core."
+  },
+  {
+    "id": "collimator",
+    "title": "Collimator design optimization for measurements of high-energy neutron cross sections",
+    "description": "We investigate computational approaches to collimator design in support of high-energy neutron cross-section experiments. The project aims to improve the quality of measurements by assessing collimator performance and its influence on experimental uncertainty.",
+    "thrust": "Digital Twins",
+    "students": [
+      "Julia Pontes",
+      "Jacob Wisienski"
+    ],
+    "image": "assets/thrusts/digital-twins-collimator.webp",
+    "image_alt": "Three-dimensional CAD model of the neutron collimator",
+    "image_style": "collimator",
+    "image_caption": "CAD model of a collimator for high-energy neutron cross-section measurements.",
+    "support": "DTRA-IIRM"
+  },
+  {
+    "id": "lunar",
+    "title": "Integration of fission surface power reactors with a lunar base",
+    "description": "Reliable power is fundamental to sustained lunar exploration. This project studies how fission surface power systems can be integrated with a lunar base, considering energy needs, system interfaces, operational scenarios, and the role of nuclear power in a resilient surface energy infrastructure.",
+    "thrust": "Advanced Reactor Designs",
+    "students": [
+      "Emmal Dashti"
+    ],
+    "image": "assets/projects/lunar-base-nasa.png",
+    "image_alt": "NASA conceptual rendering of a future lunar base with habitats, power systems and rovers",
+    "image_credit": "NASA",
+    "image_caption": "Conceptual lunar base showing habitats, surface infrastructure, and energy systems."
+  },
+  {
+    "id": "economics",
+    "title": "Techno-economic analysis of microreactors",
+    "description": "We investigate the relationship between microreactor design decisions and economic performance using INL’s open-source Microreactor Optimization Using Simulation and Economics (MOUSE) tool. The project combines physics-based estimates of reactor performance with economic assessment to explore the trade-offs that shape the competitiveness of microreactor concepts.",
+    "thrust": "Advanced Reactor Designs",
+    "students": [
+      "Reham Abdelnasser"
+    ],
+    "image": "assets/projects/mouse-tool-architecture.png",
+    "image_alt": "MOUSE architecture linking reactor physics and engineering to cost and finance assessment",
+    "support": "DOE Microreactor Program (partial support)",
+    "image_style": "white",
+    "image_credit": "INL report INL/RPT-26-96064 (2026), Figure 1 · MOUSE architecture",
+    "related_links": [
+      {
+        "url": "https://github.com/IdahoLabResearch/MOUSE",
+        "label": "MOUSE · INL GitHub repository"
+      }
+    ],
+    "image_caption": "MOUSE workflow connecting microreactor design and engineering calculations with economic analysis."
+  },
+  {
+    "id": "prometheus",
+    "title": "Agentic workflows for nuclear engineering — Prometheus",
+    "description": "Under the Prometheus project, we investigate agentic AI workflows for nuclear engineering research, exploring how computational tools can be orchestrated to support engineering analysis, reproducibility, and human review of results.",
+    "thrust": "Digital Twins",
+    "students": [
+      "Vasil Ivakimov"
+    ],
+    "image": "assets/digital-twins.png",
+    "image_alt": "Conceptual illustration of digital nuclear engineering and simulated reactor behavior",
+    "collaboration": "Co-advised with Prof. Elia Merzari at Penn State",
+    "image_caption": "Conceptual illustration of digital reactor modeling and computational engineering workflows.",
+    "support": "Prometheus initiative"
+  }
+]

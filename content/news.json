@@ -1,0 +1,34 @@
+[
+  {
+    "id": "genesis-mission",
+    "category": "Research news",
+    "year": "2026",
+    "title": "Penn State Scientists Lead Three Genesis Mission Projects",
+    "description": "Stefano Terlizzi, Yuqing Hu, and Elia Merzari are contributing to the Prometheus project, developing AI tools for planning the manufacture and construction of advanced reactors.",
+    "url": "https://www.psu.edu/news/research/story/penn-state-scientists-lead-three-genesis-mission-projects"
+  },
+  {
+    "id": "40-under-40",
+    "category": "Recognition",
+    "year": "2025",
+    "title": "Stefano Terlizzi Recognized Among Nuclear News’ 40 Under 40",
+    "description": "The recognition highlights early-career nuclear professionals. Penn State profiles Terlizzi’s microreactor research and the development of his research group.",
+    "url": "https://news.engr.psu.edu/2025/terlizzi-stefano-40-under-forty.aspx"
+  },
+  {
+    "id": "nellis-doe-fellowship",
+    "category": "Recognition",
+    "year": "2024",
+    "title": "Alex Nellis receives a DOE graduate fellowship",
+    "description": "The Nuclear Energy University Program fellowship supports Nellis’s graduate study at Penn State.",
+    "url": "https://www.psu.edu/news/engineering/story/two-nuclear-engineering-grad-students-awarded-department-energy-fellowships"
+  },
+  {
+    "id": "faculty-interview",
+    "category": "Lab news",
+    "year": "2024",
+    "title": "A conversation with Penn State’s new reactor physics faculty member",
+    "description": "Stefano discusses the computational questions that brought him to Penn State.",
+    "url": "https://news.engr.psu.edu/2024/terlizzi-stefano-qa-nuce-faculty.aspx"
+  }
+]
