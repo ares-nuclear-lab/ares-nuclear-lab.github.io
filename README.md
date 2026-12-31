@@ -1,34 +1,3 @@
 # ARES website
 
-A static GitHub Pages website for Advanced Reactor Engineering & Simulation (ARES) at Penn State. All pages are accessible without JavaScript.
-
-## Publish on GitHub Pages
-
-1. Extract the archive and put all extracted files at the root of a dedicated GitHub repository. The root should contain `index.html`, `research.html`, `people.html`, `pi.html`, `team.html`, `publications.html`, `news.html`, `join.html`, `assets/`, and the empty `.nojekyll` file. On macOS, press Command–Shift–Period in Finder to show hidden files.
-2. Commit the files to the repository’s default branch. For example, use a branch named `main`.
-3. In the repository, open **Settings → Pages → Build and deployment**. Select **Deploy from a branch**, choose your branch and **/(root)**, then save. An organization administrator can confirm whether the lab can publish a public Pages site from that repository.
-4. When the deployment succeeds, open the URL shown in **Settings → Pages**. A project repository normally appears at `https://OWNER.github.io/REPOSITORY/`. All internal links and assets are relative and support that path.
-
-For an existing personal website, a dedicated lab repository lets both sites run independently. Add a link on the personal page after the lab URL is live.
-
-[GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Penn State GitHub service](https://github.psu.edu/)
-
-## Edit the site
-
-- **index.html** contains the homepage, mission, illustrated research thrusts, news, Penn State Nuclear Engineering, opportunities, and collaborating institutions.
-- **research.html** contains the nine detailed research projects and listed sponsors, generated from **content/projects.json**. To update a project, edit its `title`, `description`, `thrust`, `students` (a list of names), `image` (a relative path to an image in assets/), `image_alt`, `image_caption`, `support`, and optional `related_links` (a list of objects with `url` and `label`), `collaboration`, `image_style`, and `image_credit`. Add replacement pictures to `assets/` and update the image path. Run `python3 scripts/update-projects.py`. The resulting Research page remains static and works without JavaScript. Preserve each project’s `id` to maintain homepage links.
-- **people.html** is the principal investigator profile and links directly to **team.html** (student and alumni directory). **pi.html** redirects to the profile for old bookmarks. PI and graduate headshots are in assets/people/. Replace the remaining headshot placeholders in team.html with approved member photos. Member research project links are generated from projects.json by update-projects.py; preserve the member project markers and use the same names on the research records and directory. Use the optional project `former_students` list for former members whose project links should appear in the directory without changing the current student tag on the Research page. Add people with confirmed names and roles.
-- **publications.html** contains the full supplied publication list. Maintain the bibliography in **content/publications.tsv** and run `python3 scripts/update-publications.py`. It generates the publication count, year navigation, and formatted citations automatically. Edit **content/news.json**, placing the newest item first, then run `python3 scripts/update-news.py` to keep the homepage’s three latest stories and the News archive synchronized. The generated pages remain readable without JavaScript.
-- **join.html** contains contact information and an embedded OpenStreetMap map with a directions link for room 224 in Hallowell Building.
-- **assets/site.css** sets typography, colors and mobile layouts. All graphics and fonts are included locally.
-- To preview on your computer, open `index.html` directly, or, from the extracted folder, run `python3 -m http.server 8000` and visit `http://localhost:8000/`.
-
-## Content and art
-
-The ARES name and original logo were supplied by the research group. The logo is bundled in `assets/ares-logo.webp`. The [group’s Penn State draft](https://sites.psu.edu/terlizzi/) supplied the research themes, project descriptions, sponsors, roster, headshot, and office details. Student and alumni roles follow its [team page](https://sites.psu.edu/terlizzi/team/). The faculty appointment and news entries also draw on [Penn State’s profile of Stefano Terlizzi](https://news.engr.psu.edu/2025/terlizzi-stefano-40-under-forty.aspx), [faculty directory](https://www.nuce.psu.edu/department/directory-detail-g.aspx?q=sbt5572) and [faculty interview](https://news.engr.psu.edu/2024/terlizzi-stefano-qa-nuce-faculty.aspx). Publication metadata follows the Google Scholar BibTeX supplied by the lab; links are provided where the supplied data or existing site included publication identifiers. Some work predates the lab and is credited to its authors. The invitation to contact the lab makes no claim about funded vacancies.
-
-The four homepage research-thrust illustrations are supplied by the lab and stored in `assets/thrusts/`. The Griffin graphic is isolated using a CSS clipping region, preserving the original uploaded file. The Research page reuses these four figures. The other illustrations include Figure 3(a) from [Wisienski & Terlizzi’s 2026 preprint](https://arxiv.org/abs/2612.38257), NASA’s [Moon Base Renderings](https://www.nasa.gov/gallery/moon-base-renderings/), and Figure 1 of [INL/RPT-26-96064](https://gain.inl.gov/content/uploads/55/2026/10/2026-Document-INL-RPT-26-96064.pdf). The hydrogen migration project uses the lab’s supplied temperature and stoichiometry figure. The Prometheus illustration is conceptual pending a project-specific picture. The MARVEL image’s narrow white left edge is masked against the black background in CSS, leaving the supplied asset and color scales unchanged. DM Sans is distributed under the included SIL Open Font License.
-
-The collaborator logos are sourced from [DOE](https://www.energy.gov/sites/default/files/timelines/DOE_Seal_Color.png), [NRC](https://seeklogo.com/vector-logo/313199/us-nuclear-regulatory-commission), [NASA](https://commons.wikimedia.org/wiki/File:NASA_logo.svg), [DTRA](https://www.dtra.mil/portals/125/Images/img/press-center/DTRA_Seal-PNG.png), [INL](https://nationallabs.org/wp-content/uploads/2017/03/idaho-lab-logo-1200x1000.png), [Sawtooth Simulation](https://sawtoothsim.com/images/logo-footer.png), and [HGP Intelligent Energy](https://hgpenergy.com/wp-content/uploads/2026/04/Group-165-1.svg). Their marks remain the property of their respective organizations; confirm applicable logo-use permissions before public publication.
-
-Hallowell Building map coordinates are from [Mapcarta / OpenStreetMap](https://mapcarta.com/25024440); the room number is provided by the lab. Project figures and source credits can be edited independently in projects.json.
+A static GitHub Pages website for Advanced Reactor Engineering & Simulation (ARES) at Penn State. 
